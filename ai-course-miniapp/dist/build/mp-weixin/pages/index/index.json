@@ -1,0 +1,13 @@
+{
+  "navigationBarTitleText": "AI课程试听",
+  "navigationBarBackgroundColor": "#ffffff",
+  "navigationBarTextStyle": "black",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "loading": "../../components/Loading",
+    "countdown-timer": "../../components/CountdownTimer",
+    "star-rating": "../../components/StarRating",
+    "coupon-popup": "../../components/CouponPopup",
+    "qr-code-popup": "../../components/QrCodePopup"
+  }
+}

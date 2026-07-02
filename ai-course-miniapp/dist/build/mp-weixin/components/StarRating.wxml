@@ -1,0 +1,1 @@
+<view class="star-rating data-v-3b1f771b" style="{{d}}"><view wx:for="{{a}}" wx:for-item="i" wx:key="b" class="{{['star', 'data-v-3b1f771b', i.c && 'active', i.d && 'half']}}" bindtap="{{i.e}}"><text class="star-icon data-v-3b1f771b">{{i.a}}</text></view><text wx:if="{{b}}" class="rating-text data-v-3b1f771b">{{c}}</text></view>

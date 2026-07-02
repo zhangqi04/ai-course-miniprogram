@@ -1,0 +1,1 @@
+"use strict";const o=require("./request.js");exports.claimCoupon=function(t){return o.post("/api/coupons/claim",{couponId:t})},exports.getCoupons=function(){return o.get("/api/coupons")},exports.getMyCoupons=function(t="all"){return o.get("/api/coupons/my",{status:t})};

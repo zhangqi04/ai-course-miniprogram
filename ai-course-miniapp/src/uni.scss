@@ -1,0 +1,129 @@
+/* === 主题色 === */
+$primary-color: #4A90D9;
+$primary-light: #6BA5E7;
+$primary-dark: #3A7BC8;
+$primary-gradient: linear-gradient(135deg, #4A90D9 0%, #357ABD 100%);
+
+/* === 辅助色 === */
+$success-color: #52c41a;
+$warning-color: #faad14;
+$error-color: #f5222d;
+$info-color: #1890ff;
+
+/* === 价格色 === */
+$price-color: #f5222d;
+$original-price-color: #999999;
+
+/* === 文字色 === */
+$text-primary: #1a1a2e;
+$text-secondary: #555;
+$text-tertiary: #999;
+$text-placeholder: #ccc;
+
+/* === 背景色 === */
+$bg-primary: #ffffff;
+$bg-secondary: #f5f6fa;
+$bg-card: #ffffff;
+
+/* === 边框 === */
+$border-color: #eee;
+$border-radius-sm: 8rpx;
+$border-radius-md: 12rpx;
+$border-radius-lg: 16rpx;
+$border-radius-xl: 24rpx;
+
+/* === 间距 === */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+
+/* === 字体大小 === */
+$font-size-xs: 20rpx;
+$font-size-sm: 24rpx;
+$font-size-md: 28rpx;
+$font-size-lg: 32rpx;
+$font-size-xl: 36rpx;
+$font-size-xxl: 44rpx;
+
+/* === 阴影 === */
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 32rpx rgba(0, 0, 0, 0.12);
+
+/* === 全局样式 === */
+page {
+	background-color: $bg-secondary;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	color: $text-primary;
+	font-size: $font-size-md;
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+
+view,
+scroll-view,
+swiper {
+	box-sizing: border-box;
+}
+
+/* 通用卡片样式 */
+.card {
+	background: $bg-card;
+	border-radius: $border-radius-lg;
+	padding: $spacing-lg;
+	margin: 0 $spacing-md $spacing-md;
+	box-shadow: $shadow-sm;
+}
+
+/* 通用按钮 */
+.btn-primary {
+	background: $primary-gradient;
+	color: #fff;
+	border: none;
+	border-radius: 48rpx;
+	padding: 24rpx 48rpx;
+	font-size: $font-size-lg;
+	font-weight: 600;
+	text-align: center;
+	box-shadow: 0 8rpx 24rpx rgba(74, 144, 217, 0.3);
+}
+
+.btn-primary:active {
+	opacity: 0.9;
+	transform: scale(0.98);
+}
+
+/* 通用分割线 */
+.divider {
+	height: 1rpx;
+	background: $border-color;
+	margin: $spacing-md 0;
+}
+
+/* 通用空状态 */
+.empty-state {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: $spacing-xl * 2;
+	color: $text-tertiary;
+	font-size: $font-size-md;
+}
+
+/* 动画 */
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(20rpx); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+	from { transform: translateY(100%); }
+	to { transform: translateY(0); }
+}
+
+.fade-in {
+	animation: fadeIn 0.3s ease-out;
+}

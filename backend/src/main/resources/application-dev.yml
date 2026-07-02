@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST:127.0.0.1}:${DB_PORT:3306}/${DB_NAME:ai_course}?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${DB_USERNAME:aicourse}
+    password: ${DB_PASSWORD:123456}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+# 微信小程序配置（开发模式 mock-login=true 时会跳过 code2session 验证）
+wx:
+  miniapp:
+    appid: ${WX_APPID:wxad2c8ef7daa15850}
+    secret: ${WX_SECRET:819f4adf136e746318d878a4b9d4572a}
+    code2session-url: https://api.weixin.qq.com/sns/jscode2session
+    mock-login: true
+
+# JWT配置
+jwt:
+  secret: ${JWT_SECRET:ai-course-jwt-secret-change-in-production}
+  expiration: 604800000
+
+# 跨域白名单（开发环境）
+cors:
+  allowed-origins:
+    - http://localhost
+    - http://localhost:*
+    - http://127.0.0.1
+    - http://127.0.0.1:*
+    - http://172.*.*.*
+    - http://172.*.*.*:*
+    - http://10.*.*.*
+    - http://10.*.*.*:*
+    - http://192.168.*.*
+    - http://192.168.*.*:*

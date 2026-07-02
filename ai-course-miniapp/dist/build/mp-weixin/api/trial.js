@@ -1,0 +1,1 @@
+"use strict";const e=require("./request.js");exports.getMyTrialRecords=function(){return e.get("/api/trial-records/my")},exports.getTrialLessonDetail=function(r){return e.get(`/api/trial-lessons/${r}`)},exports.getTrialLessons=function(r=1,t=20){return e.get("/api/trial-lessons",{page:r,size:t})},exports.saveTrialRecord=function(r){return e.post("/api/trial-records",r)};

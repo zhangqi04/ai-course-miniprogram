@@ -1,0 +1,55 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/trial/list",
+    "pages/trial/detail",
+    "pages/coupon/claim",
+    "pages/course/syllabus",
+    "pages/review/index",
+    "pages/buy/index",
+    "pages/buy/webview",
+    "pages/user/index",
+    "pages/orders/index",
+    "pages/trial/history"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "AI课程试听",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f6fa"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#4A90D9",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/trial/list",
+        "text": "试听",
+        "iconPath": "static/tab/trial.png",
+        "selectedIconPath": "static/tab/trial-active.png"
+      },
+      {
+        "pagePath": "pages/coupon/claim",
+        "text": "优惠",
+        "iconPath": "static/tab/coupon.png",
+        "selectedIconPath": "static/tab/coupon-active.png"
+      },
+      {
+        "pagePath": "pages/user/index",
+        "text": "我的",
+        "iconPath": "static/tab/user.png",
+        "selectedIconPath": "static/tab/user-active.png"
+      }
+    ]
+  },
+  "permission": {},
+  "usingComponents": {}
+}

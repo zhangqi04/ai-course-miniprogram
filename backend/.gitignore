@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.war
+
+# 环境变量（含密钥，禁止提交）
+.env
+
+# IDE
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "试听记录",
+  "navigationBarBackgroundColor": "#ffffff",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "loading": "../../components/Loading"
+  }
+}

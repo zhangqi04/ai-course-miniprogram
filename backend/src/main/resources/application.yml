@@ -1,0 +1,44 @@
+spring:
+  profiles:
+    active: dev
+  jackson:
+    # 下划线 <-> 驼峰自动转换
+    property-naming-strategy: LOWER_CAMEL_CASE
+    # 时间序列化格式
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    # 空值不输出
+    default-property-inclusion: NON_NULL
+
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+mybatis-plus:
+  configuration:
+    # 开启驼峰 <-> 下划线映射
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: AUTO
+      # 注意：本项目数据库表均无 deleted 字段，未启用软删除。
+      # 如后续需要软删除，请先在对应表和实体类中添加 deleted TINYINT 字段，
+      # 并在实体类字段上标注 @TableLogic，再按需启用以下配置。
+      # logic-delete-field: deleted
+      # logic-delete-value: 1
+      # logic-not-delete-value: 0
+
+logging:
+  level:
+    com.aicourse: DEBUG
+    org.springframework.web: INFO
+
+# 跨域配置（各环境在对应 application-{profile}.yml 中覆盖）
+cors:
+  allowed-origins:
+    - https://api.your-domain.com

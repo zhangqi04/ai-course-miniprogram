@@ -1,0 +1,36 @@
+spring:
+  datasource:
+    # ★ 人工修改：生产数据库地址、账号、密码
+    url: jdbc:mysql://127.0.0.1:3306/ai_course?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=true&allowPublicKeyRetrieval=false
+    username: your_prod_username
+    password: your_prod_password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+
+# 微信小程序配置
+wx:
+  miniapp:
+    # ★ 人工修改：填入微信小程序 AppID 和 AppSecret
+    appid: your_wx_appid_here
+    secret: your_wx_secret_here
+    code2session-url: https://api.weixin.qq.com/sns/jscode2session
+
+# JWT配置
+jwt:
+  # ★ 人工修改：生产环境必须使用高强度随机字符串（至少64位）
+  secret: your-strong-prod-jwt-secret-at-least-64-chars-change-this-now
+  # Token有效期（毫秒）：7天
+  expiration: 604800000
+
+# 跨域白名单（生产环境）
+# 【说明】uni-app 小程序原生 uni.request 不受 CORS 约束，此白名单仅对
+#         H5 网页版构建 和 HBuilderX 内置浏览器预览 生效。
+# 【上线必改】替换为实际 H5 部署域名；localhost 条目已移除，禁止在生产保留本地地址。
+cors:
+  allowed-origins:
+    # ★ 替换为正式上线的 H5 前端域名（如 https://h5.yourdomain.com）
+    - https://shturl.cc

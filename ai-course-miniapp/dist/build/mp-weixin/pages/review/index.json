@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "学员反馈",
+  "navigationBarBackgroundColor": "#ffffff",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "loading": "../../components/Loading",
+    "star-rating": "../../components/StarRating"
+  }
+}

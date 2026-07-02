@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "领取优惠券",
+  "navigationBarBackgroundColor": "#ffffff",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "loading": "../../components/Loading",
+    "countdown-timer": "../../components/CountdownTimer",
+    "coupon-popup": "../../components/CouponPopup"
+  }
+}

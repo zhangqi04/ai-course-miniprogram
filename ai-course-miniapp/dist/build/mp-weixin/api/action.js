@@ -1,0 +1,1 @@
+"use strict";const e=require("../common/vendor.js"),t=require("./request.js");function n(){const e=getCurrentPages();return e.length>0?"/"+e[e.length-1].route:""}exports.track=function(r,a={}){return o={actionType:r,actionValue:a.value||"",page:a.page||n(),channel:e.index.getStorageSync("channel")||"",extraData:a.extra||{}},t.post("/api/actions",o);var o};

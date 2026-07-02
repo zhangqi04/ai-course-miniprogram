@@ -1,0 +1,22 @@
+{
+  "name": "ai-course-miniapp",
+  "version": "1.0.0",
+  "description": "AI课程试听与优惠转化小程序",
+  "private": true,
+  "scripts": {
+    "dev:mp-weixin": "uni build -w --platform mp-weixin",
+    "build:mp-weixin": "uni build --platform mp-weixin"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "pinia": "^2.1.6"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-5010320260611001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-5010320260611001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5010320260611001",
+    "@dcloudio/types": "^3.4.31",
+    "sass": "^1.66.0",
+    "sass-loader": "^13.3.0"
+  }
+}

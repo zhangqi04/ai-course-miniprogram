@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "课程大纲",
+  "navigationBarBackgroundColor": "#ffffff",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {
+    "loading": "../../components/Loading"
+  }
+}
