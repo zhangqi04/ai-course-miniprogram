@@ -1,0 +1,19 @@
+# Java后端
+target/
+*.class
+*.log
+.idea/
+*.iml
+application-dev.yml
+
+# Uni-app小程序
+node_modules/
+unpackage/dist/
+.hbuilderx/
+package-lock.json
+
+# 系统缓存
+.DS_Store
+Thumbs.db
+*.zip
+*.rar
